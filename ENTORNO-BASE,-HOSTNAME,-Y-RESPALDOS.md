@@ -1,0 +1,3 @@
+# Hostname personalizado
+* nix-ka
+
