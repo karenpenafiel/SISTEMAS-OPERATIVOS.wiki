@@ -71,11 +71,11 @@ sudo dnf install policycoreutils-python-utils -y
 ```bash
 sudo semanage port -a -t ssh_port_t -p tcp 2121
 ```
-
-**Si el puerto ya se encuentra registrado, utilizar:**
+Si el puerto ya se encuentra registrado, utilizar:
 
 ```bash
-sudo semanage port -m -t ssh_port_t -p tcp 2121 ```
+sudo semanage port -m -t ssh_port_t -p tcp 2222
+```
 
 ---
 
