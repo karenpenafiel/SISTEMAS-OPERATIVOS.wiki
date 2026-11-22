@@ -1,5 +1,5 @@
 
-# 🌐 Configuración del Servidor HTTP (Apache)
+# Configuración del Servidor HTTP (Apache)
 
 ## 01. Instalación y verificación de Apache
 
