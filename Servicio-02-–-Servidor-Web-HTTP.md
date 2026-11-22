@@ -74,7 +74,7 @@ Guardar los cambios con `Ctrl + O`, presionar `Enter` y salir con `Ctrl + X`.
 
 ## 04. Incorporación del logotipo institucional
 
-1. Primero dentro de CentOS descarga el logo UCUENCATEC y coloca en imágenes 
+1. Primero dentro de CentOS busca el logo UCUENCATEC y elimina su fondo, posteriormente descarga el logo y coloca en imágenes, no lo dejes en descargas.
 2. Copiar el logotipo al directorio del servidor web y establecer sus permisos y contexto SELinux.
 
 En MobaXterm ejecuta:
@@ -121,7 +121,7 @@ sudo systemctl status httpd
 Abrir el navegador e ingresar la dirección IP del servidor:
 
 ```text
-http://192.168.1.8
+http://web.penafiel.lab
 ```
 
 **Resultado esperado:** Se visualiza la página web personalizada con el nombre y el logotipo institucional.
