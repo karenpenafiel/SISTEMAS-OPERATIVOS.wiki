@@ -1,4 +1,4 @@
-# `whoami`: Permite identificar qué usuario está trabajando.
+###  `whoami`: Permite identificar qué usuario está trabajando.
 * Salida esperada: **anika**
 # `hostname`: Muestra el nombre actual del equipo.
 * Salida esperada: **nix-ka**
