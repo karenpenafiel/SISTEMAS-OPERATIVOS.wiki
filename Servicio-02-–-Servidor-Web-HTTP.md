@@ -126,5 +126,4 @@ http://web.penafiel.lab
 
 **Resultado esperado:** Se visualiza la página web personalizada con el nombre y el logotipo institucional.
 
-<img width="949" height="559" alt="Captura de pantalla 2026-11-22 113226" src="https://github.com/user-attachments/assets/e5a76a62-7c2c-494e-a032-4bf6708ad63f" />
-b`:
+<img width="944" height="563" alt="image" src="https://github.com/user-attachments/assets/473b8446-4ed9-40d0-82d0-b16df10b8217" />
