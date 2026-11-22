@@ -1,7 +1,10 @@
 ### **Objetivo:** 
 Configurar un servidor DNS para acceder a una página web mediante el dominio web.penafiel.lab.
+Recomendación: Conectarte a MobaXterm para tener un control remoto y la ejecución de los comandos sean más flexibles
 
 ## 01. Instalación de paquetes
+
+Podrás ejecutar los comandos de forma remota o directo en CentOS:
 
 Instalación de BIND y herramientas para administrar y consultar el servicio DNS.
 
