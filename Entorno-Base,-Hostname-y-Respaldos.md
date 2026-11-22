@@ -1,6 +1,4 @@
 
-# 🖥️ Diagnóstico Inicial del Servidor
-
 > **Objetivo:** Comprobar la identificación del sistema y verificar que el servidor cuenta con conectividad de red.
 
 ---
@@ -12,8 +10,9 @@ Ejecutar los siguientes comandos para obtener información básica del servidor:
 ```bash
 whoami
 hostname
-ip addr
+ip a
 ```
+<img width="514" height="302" alt="image" src="https://github.com/user-attachments/assets/d45c9de7-598f-4547-8554-64220efd91d2" />
 
 ## 02. Prueba de conectividad
 
@@ -23,9 +22,9 @@ Comprobar la comunicación con una dirección externa mediante 10 paquetes:
 ping -c 10 8.8.8.8
 ```
 
-## 03. Resultado de la actividad
+## 03. Resultado a obtener:
 
-La ejecución de estos comandos permite conocer la configuración básica del servidor y comprobar su conectividad de red.
 
 ---
+<img width="400" height="230" alt="image" src="https://github.com/user-attachments/assets/ca748f70-9827-4d8e-8e92-409821d1c688" />
 
