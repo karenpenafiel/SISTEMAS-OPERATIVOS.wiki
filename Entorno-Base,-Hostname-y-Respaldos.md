@@ -28,9 +28,9 @@ Comprobar la comunicación con una dirección externa mediante 10 paquetes:
 ping -c 10 8.8.8.8
 ```
 
-## 03. Resultado a obtener:
+###  03. Resultado a obtener:
 
-`10 packets transmitted, 10 received, 0% packet loss`
+* `10 packets transmitted, 10 received, 0% packet loss`
 ---
 <img width="400" height="230" alt="image" src="https://github.com/user-attachments/assets/ca748f70-9827-4d8e-8e92-409821d1c688" />
 
