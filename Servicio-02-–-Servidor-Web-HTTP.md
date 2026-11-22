@@ -74,7 +74,10 @@ Guardar los cambios con `Ctrl + O`, presionar `Enter` y salir con `Ctrl + X`.
 
 ## 04. Incorporación del logotipo institucional
 
-Copiar el logotipo al directorio del servidor web y establecer sus permisos y contexto SELinux.
+1. Primero dentro de CentOS descarga el logo UCUENCATEC y coloca en imágenes 
+2. Copiar el logotipo al directorio del servidor web y establecer sus permisos y contexto SELinux.
+
+En MobaXterm ejecuta:
 
 ```bash
 sudo cp ~/Imágenes/logo.jpeg /var/www/html/logo.jpg
@@ -88,6 +91,8 @@ sudo restorecon -v /var/www/html/logo.jpg
 ---
 
 ## 05. Integración del logotipo en la página web
+
+En la terminal de CentOS:
 
 Abrir nuevamente el archivo HTML:
 
