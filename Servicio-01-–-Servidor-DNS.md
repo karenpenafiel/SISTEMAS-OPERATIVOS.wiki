@@ -1,8 +1,6 @@
 ### **Objetivo:** 
 Configurar un servidor DNS para acceder a una página web mediante el dominio web.penafiel.lab.
 
-# 🖥️ Configuración del Servidor DNS
-
 ## 01. Instalación de paquetes
 
 Instalación de BIND y herramientas para administrar y consultar el servicio DNS.
@@ -52,7 +50,7 @@ forwarders {
 };
 ```
 
-Agregar la declaración de la zona DNS:
+Agregar la declaración de la zona DNS al final del archivo:
 
 ```conf
 zone "penafiel.lab" IN {
@@ -61,6 +59,7 @@ zone "penafiel.lab" IN {
     allow-update { none; };
 };
 ```
+Guarda cambios:` Ctrl + O, ENTER, CTRL + X`
 
 ## 04. Creación de la zona DNS
 
@@ -147,7 +146,7 @@ nslookup web.penafiel.lab
 
 | Parámetro | Dirección |
 |---|---|
-| DNS preferido | `192.168.1.8` |
+| DNS preferido | `192.168.0.235` |
 | DNS alternativo | Sin configurar |
 
 ## 09. Comprobación desde Windows
