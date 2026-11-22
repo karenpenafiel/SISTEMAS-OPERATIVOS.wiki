@@ -74,7 +74,7 @@ sudo semanage port -a -t ssh_port_t -p tcp 2121
 Si el puerto ya se encuentra registrado, utilizar:
 
 ```bash
-sudo semanage port -m -t ssh_port_t -p tcp 2222
+sudo semanage port -m -t ssh_port_t -p tcp 2121
 ```
 
 ---
@@ -84,7 +84,7 @@ sudo semanage port -m -t ssh_port_t -p tcp 2222
 Permitir el acceso SSH mediante el nuevo puerto y actualizar las reglas del firewall.
 
 ```bash
-sudo firewall-cmd --permanent --add-port=2222/tcp
+sudo firewall-cmd --permanent --add-port=2121/tcp
 sudo firewall-cmd --reload
 ```
 
@@ -94,7 +94,7 @@ sudo firewall-cmd --reload
 sudo firewall-cmd --list-ports
 ```
 
-**Resultado esperado:** Debe aparecer `2222/tcp`.
+**Resultado esperado:** Debe aparecer `2121/tcp`.
 
 ---
 
