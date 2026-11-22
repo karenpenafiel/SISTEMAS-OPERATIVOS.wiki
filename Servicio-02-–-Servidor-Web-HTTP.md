@@ -118,10 +118,13 @@ Verificar que Apache se encuentre funcionando correctamente.
 sudo systemctl status httpd
 ```
 
-Abrir el navegador e ingresar la dirección IP del servidor:
+Abrir el navegador e ingresar la dirección del dominio configurado en el servidor DNS `penafiel.la
 
 ```text
 http://web.penafiel.lab
 ```
 
 **Resultado esperado:** Se visualiza la página web personalizada con el nombre y el logotipo institucional.
+
+<img width="949" height="559" alt="Captura de pantalla 2026-11-22 113226" src="https://github.com/user-attachments/assets/e5a76a62-7c2c-494e-a032-4bf6708ad63f" />
+b`:
