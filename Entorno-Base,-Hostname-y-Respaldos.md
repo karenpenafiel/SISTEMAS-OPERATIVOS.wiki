@@ -28,9 +28,27 @@ Comprobar la comunicación con una dirección externa mediante 10 paquetes:
 ping -c 10 8.8.8.8
 ```
 
-###  03. Resultado a obtener:
+### Resultado a obtener:
 
 * `10 packets transmitted, 10 received, 0% packet loss`
 ---
 <img width="400" height="230" alt="image" src="https://github.com/user-attachments/assets/ca748f70-9827-4d8e-8e92-409821d1c688" />
+
+
+## 03. Creación y verificación del directorio de respaldos
+
+```bash
+sudo mkdir -p /root/backups_interciclo/
+```
+- **Función:** Crea el directorio destinado a almacenar las copias de seguridad.
+- **Permisos:** Requiere privilegios de administrador (`sudo`).
+
+```bash
+sudo ls -ld /root/backups_interciclo/
+```
+- **Función:** Muestra los detalles del directorio creado.
+- **Verificación:**
+
+<img width="412" height="85" alt="image" src="https://github.com/user-attachments/assets/2be4d26c-c1e2-4a70-9254-90aee571b5cd" />
+
 
