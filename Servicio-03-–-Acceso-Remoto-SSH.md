@@ -134,3 +134,9 @@ Presionar **OK** para iniciar la conexión.
 Ingresar la contraseña del usuario cuando sea solicitada.
 
 **Resultado esperado:** Se establece una conexión SSH remota con el servidor CentOS mediante MobaXterm.
+
+<img width="643" height="424" alt="Captura de pantalla 2026-11-22 231126" src="https://github.com/user-attachments/assets/84ff80dc-486c-4ca0-b7c6-0e07f33dc620" />
+
+Conexión exitosa:
+
+<img width="606" height="260" alt="image" src="https://github.com/user-attachments/assets/f2e6fdda-f081-4d0f-a421-eaa586926197" />
