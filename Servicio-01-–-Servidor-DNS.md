@@ -197,6 +197,10 @@ nslookup web.penafiel.lab
 | DNS preferido | `192.168.0.235` |
 | DNS alternativo | Sin configurar |
 
+Resultado de como debe quedar:
+
+<img width="462" height="281" alt="image" src="https://github.com/user-attachments/assets/c21418f2-561c-4792-9879-7303ef427305" />
+
 ## 09. Comprobación desde Windows
 
 Abrir el símbolo del sistema (CMD) y ejecutar:
@@ -206,3 +210,6 @@ nslookup web.penafiel.lab
 ```
 
 **Resultado esperado:** Resolución del dominio hacia `192.168.1.8`.
+
+<img width="425" height="162" alt="image" src="https://github.com/user-attachments/assets/e3f1f532-5c68-4a4a-96cd-39449b82f431" />
+
