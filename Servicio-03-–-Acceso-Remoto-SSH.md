@@ -125,7 +125,7 @@ Introducir los siguientes datos:
 
 | Parámetro | Configuración |
 |---|---|
-| Remote host | IP del servidor CentOS `192.168.1.9` |
+| Remote host | IP del servidor CentOS `192.168.0.235` |
 | Specify username | Usuario de CentOS `anika`|
 | Port | `2121` |
 
